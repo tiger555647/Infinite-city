@@ -1,0 +1,23 @@
+{
+  "name": "infinite-skyline-free-flight",
+  "version": "0.1.0",
+  "description": "Offline procedural 3D skyscraper city with free-flight camera",
+  "main": "main.js",
+  "author": "OpenAI",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "22.3.27",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.infiniteskyline.freeflight",
+    "productName": "Infinite Skyline - Free Flight",
+    "asar": true,
+    "files": ["main.js", "app/**/*", "package.json"],
+    "win": { "target": ["portable"], "artifactName": "Infinite-Skyline-Winlator-${version}-x64.${ext}" }
+  }
+}
